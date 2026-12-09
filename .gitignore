@@ -3,3 +3,5 @@ dist/
 .wrangler/
 .cloudflare/
 /public/pdfjs/
+tmp/
+/output/*.zip

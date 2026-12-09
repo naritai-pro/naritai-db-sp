@@ -12,3 +12,9 @@
 本番反映のためにローカルから `wrangler deploy`、`cf deploy`、`npm run deploy` を実行しない。ローカルのCLI認証先は本番のCloudflareアカウントと異なる場合があるため、Workersの直接デプロイや `workers.dev` での確認を、本番反映の代わりにしない。
 
 Cloudflare CLIは `cf` を使用する。設定は `cloudflare.config.ts`、ビルドは `npm run build`、アップロードなしの検証は `npm run check:deploy`。Cloudflare Workers Buildsはビルドコマンド `npm run build`、デプロイコマンド `npm run deploy` に設定済み。
+
+# Cloudflare管理画面の操作
+
+Cloudflare管理画面を操作するときは、ユーザーが普段使っているChromeの専用バックグラウンドタブを使う。ユーザーの既存タブと入力フォーカスを維持する。作業用の別Chromeや別プロファイルには切り替えない。普段のChromeにあるログイン状態やパスキーを利用し、本人による認証が必要な場合はそのタブで引き継ぐ。
+
+バックグラウンド操作が使えない場合は理由を伝え、ユーザーがその場で明示的に依頼した場合のみ前面操作に切り替える。

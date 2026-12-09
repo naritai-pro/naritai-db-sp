@@ -1,0 +1,11 @@
+Use case: ads-marketing
+Create a polished new Japanese website OGP image based on the attached existing OGP (reference image). Landscape 1200:630 aspect ratio, preferably exactly 1200x630 pixels.
+Preserve the white background, deep dark teal color (#193d45 approximately), rounded square DB logo with white DB letters, bold clean Japanese sans-serif typography. Redesign the layout to accommodate the following copy with excellent readability at social thumbnail size. Flat clean professional typography, no photography, no gradients or unnecessary decorations.
+Exact text:
+データベーススペシャリスト試験
+10年分の過去問解説を、
+無料で。
+2016–2025年収録 ｜ 午前Ⅰ・午後Ⅰ・午後Ⅱ
+ブラウザで過去問に挑戦！
+PDFあり ｜ AI質問用プロンプトをコピー
+Layout: smaller DB logo and exam title in top header. Hero copy '10年分の過去問解説を、' and '無料で。' is largest and strongest, with ample balanced spacing. Year and exam coverage beneath. Then 'ブラウザで過去問に挑戦！' prominently below year line, ABOVE final PDF/AI feature line. Final feature line can sit in a pale teal band. Maintain 55px safe margins, don't crop anything. All six exact text elements mandatory, Japanese characters accurate, no other text. Preserve refined restrained visual continuity with reference while making all benefits legible.
